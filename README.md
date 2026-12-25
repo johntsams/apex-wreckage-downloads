@@ -1,13 +1,13 @@
-# Apex Wreckage downloads
+# Apex Wreckage
 
-Installers and updates for Apex Wreckage, a vehicular combat game for Windows.
+Newest version: **0.18.0** (Windows)
 
-**[Download the newest version](https://github.com/johntsams/apex-wreckage-downloads/releases/latest)**: pick the file whose name starts with `ApexWreckage-Setup`.
+## [⬇ Download the game](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.18.0/ApexWreckage-Setup-0.18.0.exe)
 
-1. Run the file. It installs for your Windows account only and needs no administrator password.
-2. The installer isn't code signed, so Windows may show a blue "Windows protected your PC" box. If you downloaded the file from this page, choose **More info**, then **Run anyway**.
-3. To play online together, everyone needs the same version.
+823 MB
 
-From version 0.10.0 on, the game offers new versions when it starts. You don't need the `ApexWreckage-Update` files or `latest.json`; the game fetches them itself.
+1. Open the file you downloaded.
+2. If Windows shows a blue warning, click **More info**, then **Run anyway**.
+3. Click through the installer and play.
 
-To remove the game, use **Installed apps** in Windows Settings.
+**Already have the game?** Start it and click **Update now**.

@@ -1,10 +1,10 @@
 # Apex Wreckage
 
-Newest version: **0.19.1** (Windows)
+Newest version: **0.20.1** (Windows)
 
-## [⬇ Download the game](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.19.1/ApexWreckage-Setup-0.19.1.exe)
+## [⬇ Download the game](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.20.1/ApexWreckage-Setup-0.20.1.exe)
 
-826 MB
+827 MB
 
 1. Open the file you downloaded.
 2. If Windows shows a blue warning, click **More info**, then **Run anyway**.

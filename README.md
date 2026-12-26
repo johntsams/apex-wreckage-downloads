@@ -1,8 +1,8 @@
 # Apex Wreckage
 
-Newest version: **0.31.0** (Windows)
+Newest version: **0.32.0** (Windows)
 
-## [⬇ Download the game](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.31.0/ApexWreckage-Setup-0.31.0.exe)
+## [⬇ Download the game](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.32.0/ApexWreckage-Setup-0.32.0.exe)
 
 1.1 GB
 

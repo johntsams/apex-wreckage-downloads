@@ -13,4 +13,12 @@ Newest version: **0.36.0** (Windows and Linux)
 1. Right-click the file, open **Properties** and allow it to run as a program.
 2. Double-click it and play.
 
-**Already have the game?** Start it and click **Update now**. On Windows, versions before 0.34.0 can't update themselves, so download the installer above once more. It keeps your settings.
+**Mac (test version):** [⬇ Download the zip](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.36.0/ApexWreckage-0.36.0-mac.zip) (1.3 GB)
+
+1. Open the zip and drag **Apex Wreckage** into **Applications**.
+2. Open it. Your Mac will refuse the first time.
+3. Go to **System Settings**, **Privacy & Security**, scroll down and click **Open Anyway**.
+
+Needs macOS 13 or newer on Apple Silicon.
+
+**Already have the game?** On Windows and Linux, start it and click **Update now**. On Windows, versions before 0.34.0 can't update themselves, so download the installer above once more. It keeps your settings.

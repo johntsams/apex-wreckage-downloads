@@ -1,8 +1,8 @@
-# Apex Wreckage
+# Roswell Wreckage
 
-Newest version: **0.37.0** (Windows and Linux)
+Newest version: **0.38.0** (Windows and Linux). The game used to be called Apex Wreckage.
 
-**Windows:** [⬇ Download the installer](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.37.0/ApexWreckage-Setup-0.37.0.exe) (1.3 GB)
+**Windows:** [⬇ Download the installer](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.38.0/ApexWreckage-Setup-0.38.0.exe) (1.6 GB)
 
 1. Open the file you downloaded.
 2. If Windows shows a blue warning, click **More info**, then **Run anyway**.
@@ -12,7 +12,7 @@ Newest version: **0.37.0** (Windows and Linux)
 
 Only for PCs with an ARM processor, such as a Snapdragon X. Install it like the Windows version above. It can't update itself yet, so come back here for newer versions.
 
-**Linux:** [⬇ Download the AppImage](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.37.0/ApexWreckage-0.37.0-x86_64.AppImage) (1.3 GB)
+**Linux:** [⬇ Download the AppImage](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.38.0/ApexWreckage-0.38.0-x86_64.AppImage) (1.6 GB)
 
 1. Right-click the file, open **Properties** and allow it to run as a program.
 2. Double-click it and play.

@@ -1,10 +1,10 @@
 # Roswell Wreckage
 
-Newest version: **0.47.0** (Windows and Linux). The game used to be called Apex Wreckage.
+Newest version: **0.48.0** (Windows and Linux). The game used to be called Apex Wreckage.
 
-**What's new:** a juggernaut battle mode, hotels to drive on in Snake Eyes, and small updates on Linux from now on. [All changes](https://github.com/johntsams/apex-wreckage-downloads/blob/main/CHANGES.md)
+**What's new:** better light and shade, more detail on seven maps, clearer menus and a new driver. [All changes](https://github.com/johntsams/apex-wreckage-downloads/blob/main/CHANGES.md)
 
-**Windows:** [⬇ Download the installer](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.47.0/ApexWreckage-Setup-0.47.0.exe) (1.9 GB)
+**Windows:** [⬇ Download the installer](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.48.0/ApexWreckage-Setup-0.48.0.exe) (2.0 GB)
 
 1. Open the file you downloaded.
 2. If Windows shows a blue warning, click **More info**, then **Run anyway**.
@@ -14,7 +14,7 @@ Newest version: **0.47.0** (Windows and Linux). The game used to be called Apex 
 
 Only for PCs with an ARM processor, such as a Snapdragon X. Install it like the Windows version above. It can't update itself yet, so come back here for newer versions.
 
-**Linux:** [⬇ Download the AppImage](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.47.0/ApexWreckage-0.47.0-x86_64.AppImage) (2.0 GB)
+**Linux:** [⬇ Download the AppImage](https://github.com/johntsams/apex-wreckage-downloads/releases/download/v0.48.0/ApexWreckage-0.48.0-x86_64.AppImage) (2.1 GB)
 
 1. Right-click the file, open **Properties** and allow it to run as a program.
 2. Double-click it and play.
